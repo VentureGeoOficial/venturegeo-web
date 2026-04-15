@@ -1,0 +1,79 @@
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: light dark;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html,
+body {
+  height: 100%;
+  width: 100%;
+  background-color: #19305A;
+  color: #FFFFFF;
+  font-family: 'Montserrat', system-ui, sans-serif;
+}
+
+#root {
+  width: 100%;
+  margin: 0 auto;
+}
+
+/* Smooth scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #0F1E35;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #CCFF00;
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #B8E600;
+}
+
+/* Utility classes */
+.text-accent-lime {
+  color: #CCFF00;
+}
+
+.text-accent-blue {
+  color: #00D2FF;
+}
+
+.bg-accent-lime {
+  background-color: #CCFF00;
+  color: #19305A;
+}
+
+.bg-accent-blue {
+  background-color: #00D2FF;
+  color: #19305A;
+}
+
+.btn-primary {
+  @apply px-6 py-2 bg-accent-lime text-primary font-semibold rounded-lg hover:bg-yellow-400 transition-colors;
+}
+
+.btn-secondary {
+  @apply px-6 py-2 bg-accent-blue text-primary font-semibold rounded-lg hover:bg-cyan-400 transition-colors;
+}
+
+.btn-ghost {
+  @apply px-6 py-2 bg-transparent border border-accent-lime text-accent-lime font-semibold rounded-lg hover:bg-accent-lime hover:text-primary transition-colors;
+}
